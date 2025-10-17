@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "api/stores/index.js": {
+      "maxDuration": 10
+    },
+    "api/stores/[id].js": {
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/stores",
+      "destination": "/api/stores/index.js"
+    },
+    {
+      "source": "/api/stores/:id",
+      "destination": "/api/stores/[id].js"
+    }
+  ]
+}
