@@ -1,0 +1,1027 @@
+﻿[
+    {
+        "storeId": 76660,
+        "storeCode": "TR_00000171",
+        "storeActive": true,
+        "projectStoreId": 612420,
+        "projectStoreCode": "UNI_1035101255",
+        "projectStoreName": "Магнит Косметик",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Пензенская обл, Пенза, Тепличная ул, 9",
+        "region": "Пензенская обл",
+        "merchs": [
+            {
+                "id": 42260,
+                "login": "Ionova_EA1",
+                "fullName": "Ионова Елена Александровна"
+            },
+            {
+                "id": 72323,
+                "login": "konovalova_ts1",
+                "fullName": "Коновалова Татьяна Степановна"
+            },
+            {
+                "id": 76321,
+                "login": "korobkova_ea",
+                "fullName": "Коробкова Екатерина Александровна"
+            },
+            {
+                "id": 82110,
+                "login": "maleeva_om",
+                "fullName": "Малеева Ольга Михайловна"
+            },
+            {
+                "id": 82219,
+                "login": "marunkova_yum",
+                "fullName": "Марункова Юлия Михайловна"
+            },
+            {
+                "id": 82827,
+                "login": "tsareva_oa",
+                "fullName": "Царёва Ольга Алексеевна"
+            },
+            {
+                "id": 83057,
+                "login": "irzyeva_ea",
+                "fullName": "Ирзыева Елена Александровна"
+            },
+            {
+                "id": 83092,
+                "login": "rygalova_na",
+                "fullName": "Рыгалова Наталья Александровна"
+            },
+            {
+                "id": 83511,
+                "login": "daminova_er",
+                "fullName": "Даминова Эльвира Рафаильевна"
+            },
+            {
+                "id": 116816,
+                "login": "dopvizity_marunkova_yum",
+                "fullName": "Допвизиты_Марункова Юлия Михайловна"
+            },
+            {
+                "id": 127949,
+                "login": "dopvizity_maleeva_om",
+                "fullName": "Допвизиты_Малеева Ольга Михайловна"
+            },
+            {
+                "id": 127956,
+                "login": "dopvizity_rygalova_na",
+                "fullName": "Допвизиты_Рыгалова Наталья Александровна"
+            },
+            {
+                "id": 128869,
+                "login": "yakusheva_sv",
+                "fullName": "Якушева Софья Витальевна"
+            },
+            {
+                "id": 129114,
+                "login": "kuchina_tyu",
+                "fullName": "Кучина Татьяна Юрьевна"
+            },
+            {
+                "id": 130201,
+                "login": "demidenko_km",
+                "fullName": "Демиденко Кристина Максимовна"
+            },
+            {
+                "id": 130444,
+                "login": "dopvizity__kt",
+                "fullName": "допвизиты_ Кучина Татьяна"
+            },
+            {
+                "id": 133000,
+                "login": "badan_ke",
+                "fullName": "Бадан Ксения Евгеньевна"
+            },
+            {
+                "id": 133463,
+                "login": "but-gusaim_ev",
+                "fullName": "Бут-Гусаим Евгения Викторовна"
+            },
+            {
+                "id": 133765,
+                "login": "lukicheva_ve",
+                "fullName": "Лукичева Виктория Евгеньевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 39619,
+                "login": "babenko_a",
+                "fullName": "Бабенко Алексей Александрович"
+            }
+        ],
+        "roleMobileCount": 19,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1035101255",
+        "projectSaleChannelLike": "DRUG DISCOUNT",
+        "trBranchLike": "Волга",
+        "projectBranchLike": "VOLGA",
+        "city": "Пенза",
+        "street": "Тепличная ул",
+        "projectName": "UniRus_MCH",
+        "projectId": 56
+    },
+    {
+        "storeId": 76660,
+        "storeCode": "TR_00000171",
+        "storeActive": true,
+        "projectStoreId": 574734,
+        "projectStoreCode": "Mars_8576",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Пензенская обл, Пенза, Тепличная ул, 9",
+        "region": "Пензенская обл",
+        "merchs": [
+            {
+                "id": 24194,
+                "login": "zim_test",
+                "fullName": "Тестовый Мерчендайзер ."
+            },
+            {
+                "id": 34113,
+                "login": "bocharnikova_sa",
+                "fullName": "Бочарникова Светлана Андреевна"
+            },
+            {
+                "id": 35679,
+                "login": "makarov_sk",
+                "fullName": "Макаров Сергей Константинович"
+            },
+            {
+                "id": 40676,
+                "login": "sharifova_sm",
+                "fullName": "Шарифова Сарида Мазахиркызы"
+            },
+            {
+                "id": 76651,
+                "login": "markova_kv",
+                "fullName": "Маркова Ксения Викторовна"
+            },
+            {
+                "id": 78842,
+                "login": "podnyakova_ds",
+                "fullName": "Поднякова Дарья Сергеевна"
+            },
+            {
+                "id": 128217,
+                "login": "shishikina_ee",
+                "fullName": "Шишикина Екатерина Евгеньевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 27009,
+                "login": "sv_tm",
+                "fullName": "СВ Тест Марс1"
+            },
+            {
+                "id": 27813,
+                "login": "putilova_oi",
+                "fullName": "Путилова Ольга Ивановна"
+            },
+            {
+                "id": 34097,
+                "login": "kachan_nn",
+                "fullName": "Качан Наталья Николаевна"
+            },
+            {
+                "id": 35310,
+                "login": "kurguzova_ta",
+                "fullName": "Кургузова Татьяна Александровна"
+            },
+            {
+                "id": 77623,
+                "login": "ershova_ea",
+                "fullName": "Ершова Елена Александровна"
+            },
+            {
+                "id": 80627,
+                "login": "harlamov_aa1",
+                "fullName": "Харламов Артем Алексеевич"
+            },
+            {
+                "id": 81981,
+                "login": "kurguzova_ta2",
+                "fullName": "Кургузова Татьяна Александровна"
+            },
+            {
+                "id": 129436,
+                "login": "dinasheva_za",
+                "fullName": "Динашева Зарема Алимханова"
+            }
+        ],
+        "roleMobileCount": 7,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "2874850",
+        "projectSaleChannelLike": "DISCOUNTER - NATIONAL BRANDED ",
+        "trBranchLike": "Волга",
+        "projectBranchLike": "Волга",
+        "city": "Пенза",
+        "street": "Тепличная ул",
+        "projectName": "Mars",
+        "projectId": 28
+    },
+    {
+        "storeId": 76671,
+        "storeCode": "TR_00000173",
+        "storeActive": true,
+        "projectStoreId": 294830,
+        "projectStoreCode": "Mars_3656",
+        "projectStoreName": "Флотов",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Ульяновская обл, Ульяновск, 50-летия ВЛКСМ пр-кт, 7",
+        "region": "Ульяновская обл",
+        "merchs": [
+            {
+                "id": 35660,
+                "login": "fevraleva_ev",
+                "fullName": "Февралева Екатерина Владимировна"
+            },
+            {
+                "id": 35821,
+                "login": "dorogov_as",
+                "fullName": "Дорогов Антон Сергеевич"
+            },
+            {
+                "id": 76651,
+                "login": "markova_kv",
+                "fullName": "Маркова Ксения Викторовна"
+            },
+            {
+                "id": 78763,
+                "login": "sharushova_lf",
+                "fullName": "Шарушова Лилия Фагимовна"
+            },
+            {
+                "id": 130152,
+                "login": "lysova_ev",
+                "fullName": "Лысова Елена Вячеславовна"
+            },
+            {
+                "id": 130946,
+                "login": "sidorova_ar",
+                "fullName": "Сидорова Альбина Рафатовна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 27009,
+                "login": "sv_tm",
+                "fullName": "СВ Тест Марс1"
+            },
+            {
+                "id": 35310,
+                "login": "kurguzova_ta",
+                "fullName": "Кургузова Татьяна Александровна"
+            },
+            {
+                "id": 35666,
+                "login": "guryanov_ev",
+                "fullName": "Гурьянов Евгений Викторович"
+            },
+            {
+                "id": 81981,
+                "login": "kurguzova_ta2",
+                "fullName": "Кургузова Татьяна Александровна"
+            },
+            {
+                "id": 129436,
+                "login": "dinasheva_za",
+                "fullName": "Динашева Зарема Алимханова"
+            }
+        ],
+        "roleMobileCount": 6,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1060374",
+        "projectSaleChannelLike": "DISCOUNTER - NATIONAL BRANDED ",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "Волга",
+        "city": "Ульяновск",
+        "street": "50-летия ВЛКСМ пр-кт",
+        "projectName": "Mars",
+        "projectId": 28
+    },
+    {
+        "storeId": 76671,
+        "storeCode": "TR_00000173",
+        "storeActive": true,
+        "projectStoreId": 699498,
+        "projectStoreCode": "MarsTM_06836",
+        "projectStoreName": "Флотов",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Ульяновская обл, Ульяновск, 50-летия ВЛКСМ пр-кт, 7",
+        "region": "Ульяновская обл",
+        "merchs": [
+            {
+                "id": 35660,
+                "login": "fevraleva_ev",
+                "fullName": "Февралева Екатерина Владимировна"
+            },
+            {
+                "id": 76651,
+                "login": "markova_kv",
+                "fullName": "Маркова Ксения Викторовна"
+            },
+            {
+                "id": 78763,
+                "login": "sharushova_lf",
+                "fullName": "Шарушова Лилия Фагимовна"
+            },
+            {
+                "id": 95436,
+                "login": "tehmerch_uu",
+                "fullName": "Техмерч Ульяновск 1"
+            },
+            {
+                "id": 130946,
+                "login": "sidorova_ar",
+                "fullName": "Сидорова Альбина Рафатовна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 35310,
+                "login": "kurguzova_ta",
+                "fullName": "Кургузова Татьяна Александровна"
+            },
+            {
+                "id": 35666,
+                "login": "guryanov_ev",
+                "fullName": "Гурьянов Евгений Викторович"
+            },
+            {
+                "id": 81231,
+                "login": "ganeev_mr",
+                "fullName": "Ганеев Марсель Раисович"
+            },
+            {
+                "id": 129436,
+                "login": "dinasheva_za",
+                "fullName": "Динашева Зарема Алимханова"
+            }
+        ],
+        "roleMobileCount": 5,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1060374",
+        "projectSaleChannelLike": "Без канала",
+        "trBranchLike": "Центр",
+        "projectBranchLike": "Центр",
+        "city": "Ульяновск",
+        "street": "50-летия ВЛКСМ пр-кт",
+        "projectName": "Техмерч Mars PN",
+        "projectId": 154
+    },
+    {
+        "storeId": 76671,
+        "storeCode": "TR_00000173",
+        "storeActive": true,
+        "projectStoreId": 553151,
+        "projectStoreCode": "UNI_1000000000057035",
+        "projectStoreName": "Магнит Косметик",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Ульяновская обл, Ульяновск, 50-летия ВЛКСМ пр-кт, 7",
+        "region": "Ульяновская обл",
+        "merchs": [
+            {
+                "id": 71233,
+                "login": "gimadieva_ag",
+                "fullName": "Гимадиева Алсу Гимрановна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 39688,
+                "login": "mykhno_o",
+                "fullName": "Мыхно Ольга Анатольевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1000000000057035",
+        "projectSaleChannelLike": "DRUG DISCOUNT",
+        "trBranchLike": "Волга",
+        "projectBranchLike": "VOLGA",
+        "city": "Ульяновск",
+        "street": "50-летия ВЛКСМ пр-кт",
+        "projectName": "UniRus_MCH",
+        "projectId": 56
+    },
+    {
+        "storeId": 76679,
+        "storeCode": "TR_00000175",
+        "storeActive": true,
+        "projectStoreId": 769582,
+        "projectStoreCode": "MarsTM_12777",
+        "projectStoreName": "Рутений",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Татарстан Респ, Бугульма, 14 Павших ул, 23",
+        "region": "Татарстан Респ",
+        "merchs": [
+            {
+                "id": 116948,
+                "login": "qiwi_mk",
+                "fullName": "Киви Магнит МК MOBILE"
+            }
+        ],
+        "supervisors": [],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1057833",
+        "projectSaleChannelLike": "Без канала",
+        "trBranchLike": "Центр",
+        "projectBranchLike": "Центр",
+        "city": "Бугульма",
+        "street": "14 Павших ул",
+        "projectName": "Техмерч Mars PN",
+        "projectId": 154
+    },
+    {
+        "storeId": 76680,
+        "storeCode": "TR_00000176",
+        "storeActive": true,
+        "projectStoreId": 557929,
+        "projectStoreCode": "UNI_1058500029",
+        "projectStoreName": "Магнит Косметик",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Кировская обл, Киров, Московская ул, 181",
+        "region": "Кировская обл",
+        "merchs": [
+            {
+                "id": 83806,
+                "login": "stepanova_ea",
+                "fullName": "Степанова Елена Александровна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 39688,
+                "login": "mykhno_o",
+                "fullName": "Мыхно Ольга Анатольевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1058500029",
+        "projectSaleChannelLike": "DRUG DISCOUNT",
+        "trBranchLike": "Волга",
+        "projectBranchLike": "VOLGA",
+        "city": "Киров",
+        "street": "Московская ул",
+        "projectName": "UniRus_MCH",
+        "projectId": 56
+    },
+    {
+        "storeId": 76682,
+        "storeCode": "TR_00000177",
+        "storeActive": true,
+        "projectStoreId": 601587,
+        "projectStoreCode": "UNI_1035200937",
+        "projectStoreName": "Магнит Косметик",
+        "projectStoreActive": true,
+        "chainName": "Магнит МК",
+        "chainBanner": "Магнит МК",
+        "fullAddress": "Челябинская обл, Копейск, Славы пр-кт, 20",
+        "region": "Челябинская обл",
+        "merchs": [
+            {
+                "id": 80917,
+                "login": "serebryakova_nv",
+                "fullName": "Серебрякова Наталья Валерьевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 39621,
+                "login": "bajramova_a",
+                "fullName": "Байрамова Альбина Гайсаевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1035200937",
+        "projectSaleChannelLike": "DRUG DISCOUNT",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "URAL",
+        "city": "Копейск",
+        "street": "Славы пр-кт",
+        "projectName": "UniRus_MCH",
+        "projectId": 56
+    },
+    {
+        "storeId": 76702,
+        "storeCode": "TR_00000181",
+        "storeActive": true,
+        "projectStoreId": 627946,
+        "projectStoreCode": "SKZ_0295",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Ханты-Мансийский Автономный округ - Югра АО, Сургут, 30 лет Победы, 76",
+        "region": "Ханты-Мансийский Автономный округ - Югра АО",
+        "merchs": [
+            {
+                "id": 81468,
+                "login": "yashenko_ga1",
+                "fullName": "Ященко Гера Аветиковна"
+            },
+            {
+                "id": 81725,
+                "login": "eee_test",
+                "fullName": "EEE EEE1 EEE2"
+            },
+            {
+                "id": 94814,
+                "login": "shafikova_ov",
+                "fullName": "Шафикова Оксана Васильевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 76952,
+                "login": "podkovka_ao1",
+                "fullName": "Подковка Алена Олеговна"
+            },
+            {
+                "id": 82003,
+                "login": "tsareva_en",
+                "fullName": "Царева Елена Николаевна"
+            }
+        ],
+        "roleMobileCount": 3,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "SKZ_0295",
+        "projectSaleChannelLike": "HYPERMARKET ",
+        "trBranchLike": "Сибирь",
+        "projectBranchLike": "Сибирь",
+        "city": "Сургут",
+        "street": "30 лет Победы",
+        "projectName": "Сладкая Сказка",
+        "projectId": 103
+    },
+    {
+        "storeId": 76702,
+        "storeCode": "TR_00000181",
+        "storeActive": true,
+        "projectStoreId": 573503,
+        "projectStoreCode": "RUS_121411",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Ханты-Мансийский Автономный округ - Югра АО, Сургут, 30 лет Победы, 76",
+        "region": "Ханты-Мансийский Автономный округ - Югра АО",
+        "merchs": [],
+        "supervisors": [],
+        "roleMobileCount": 0,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "121411",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "Урал",
+        "city": "Сургут",
+        "street": "30 лет Победы",
+        "projectName": "Русагро",
+        "projectId": 55
+    },
+    {
+        "storeId": 76702,
+        "storeCode": "TR_00000181",
+        "storeActive": true,
+        "projectStoreId": 587561,
+        "projectStoreCode": "SP_007469",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Ханты-Мансийский Автономный округ - Югра АО, Сургут, 30 лет Победы, 76",
+        "region": "Ханты-Мансийский Автономный округ - Югра АО",
+        "merchs": [],
+        "supervisors": [],
+        "roleMobileCount": 0,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "SP_007469",
+        "projectSaleChannelLike": "Без канала",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "Урал",
+        "city": "Сургут",
+        "street": "30 лет Победы",
+        "projectName": "SP-Audit",
+        "projectId": 79
+    },
+    {
+        "storeId": 76702,
+        "storeCode": "TR_00000181",
+        "storeActive": true,
+        "projectStoreId": 272679,
+        "projectStoreCode": "UM_00019",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Ханты-Мансийский Автономный округ - Югра АО, Сургут, 30 лет Победы, 76",
+        "region": "Ханты-Мансийский Автономный округ - Югра АО",
+        "merchs": [],
+        "supervisors": [
+            {
+                "id": 33638,
+                "login": "kirova_tv",
+                "fullName": "Кирова Татьяна Викторовна"
+            }
+        ],
+        "roleMobileCount": 0,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1306",
+        "projectSaleChannelLike": "CASH & CARRY",
+        "trBranchLike": "Север",
+        "projectBranchLike": "Север",
+        "city": "Сургут",
+        "street": "30 лет Победы",
+        "projectName": "Умалат",
+        "projectId": 39
+    },
+    {
+        "storeId": 76702,
+        "storeCode": "TR_00000181",
+        "storeActive": true,
+        "projectStoreId": 633374,
+        "projectStoreCode": "Kimb_03361",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Ханты-Мансийский Автономный округ - Югра АО, Сургут, 30 лет Победы, 76",
+        "region": "Ханты-Мансийский Автономный округ - Югра АО",
+        "merchs": [
+            {
+                "id": 70490,
+                "login": "nirova_zm",
+                "fullName": "Нирова Залина Муссовна"
+            },
+            {
+                "id": 80989,
+                "login": "davydova_av",
+                "fullName": "Давыдова Анна Васильевна"
+            },
+            {
+                "id": 129059,
+                "login": "kovalenko_ev",
+                "fullName": "Коваленко Елена Владимировна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 76952,
+                "login": "podkovka_ao1",
+                "fullName": "Подковка Алена Олеговна"
+            },
+            {
+                "id": 82003,
+                "login": "tsareva_en",
+                "fullName": "Царева Елена Николаевна"
+            }
+        ],
+        "roleMobileCount": 3,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "713425",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Сибирь",
+        "projectBranchLike": "Сибирь",
+        "city": "Сургут",
+        "street": "30 лет Победы",
+        "projectName": "TR_Kimberly",
+        "projectId": 15
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 272680,
+        "projectStoreCode": "UM_00020",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [],
+        "supervisors": [],
+        "roleMobileCount": 0,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1078",
+        "projectSaleChannelLike": "CASH & CARRY",
+        "trBranchLike": "Север",
+        "projectBranchLike": "Север",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "Умалат",
+        "projectId": 39
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 633209,
+        "projectStoreCode": "Kimb_03173",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [
+            {
+                "id": 78029,
+                "login": "sautina_on",
+                "fullName": "Саутина Ольга Николаевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 45678,
+                "login": "ulevataya_gv",
+                "fullName": "Улеватая Галина Викторовна"
+            },
+            {
+                "id": 83497,
+                "login": "pirozhkova_as",
+                "fullName": "Пирожкова Анна Сергеевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "670273",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Поволжье",
+        "projectBranchLike": "Поволжье",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "TR_Kimberly",
+        "projectId": 15
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 293461,
+        "projectStoreCode": "ARN_18",
+        "projectStoreName": "Формат Met",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [
+            {
+                "id": 71773,
+                "login": "vmo_test",
+                "fullName": "Ветряков Михаил test"
+            },
+            {
+                "id": 78029,
+                "login": "sautina_on",
+                "fullName": "Саутина Ольга Николаевна"
+            },
+            {
+                "id": 81725,
+                "login": "eee_test",
+                "fullName": "EEE EEE1 EEE2"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 45678,
+                "login": "ulevataya_gv",
+                "fullName": "Улеватая Галина Викторовна"
+            },
+            {
+                "id": 83497,
+                "login": "pirozhkova_as",
+                "fullName": "Пирожкова Анна Сергеевна"
+            }
+        ],
+        "roleMobileCount": 3,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "9382",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Поволжье",
+        "projectBranchLike": "Поволжье",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "ARNEST",
+        "projectId": 22
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 627948,
+        "projectStoreCode": "SKZ_0297",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [
+            {
+                "id": 130723,
+                "login": "semecheva_yus",
+                "fullName": "Семечева Юлия Сергеевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 45678,
+                "login": "ulevataya_gv",
+                "fullName": "Улеватая Галина Викторовна"
+            },
+            {
+                "id": 83497,
+                "login": "pirozhkova_as",
+                "fullName": "Пирожкова Анна Сергеевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "SKZ_0297",
+        "projectSaleChannelLike": "HYPERMARKET ",
+        "trBranchLike": "Поволжье",
+        "projectBranchLike": "Поволжье/Урал2",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "Сладкая Сказка",
+        "projectId": 103
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 582117,
+        "projectStoreCode": "SP_001306",
+        "projectStoreName": "",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [],
+        "supervisors": [],
+        "roleMobileCount": 0,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "SP_001306",
+        "projectSaleChannelLike": "Без канала",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "Урал",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "SP-Audit",
+        "projectId": 79
+    },
+    {
+        "storeId": 76703,
+        "storeCode": "TR_00000182",
+        "storeActive": true,
+        "projectStoreId": 558504,
+        "projectStoreCode": "UNI_1062200001",
+        "projectStoreName": "METRO",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Челябинская обл, Магнитогорск, 50-летия Магнитки, 69",
+        "region": "Челябинская обл",
+        "merchs": [
+            {
+                "id": 42288,
+                "login": "Kalashnikova_KS",
+                "fullName": "Калашникова Ксения Сергеевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 39618,
+                "login": "arkhipova_i",
+                "fullName": "Архипова Инна Чеславовна"
+            },
+            {
+                "id": 39694,
+                "login": "potapova_a",
+                "fullName": "Потапова Анастасия Валерьевна"
+            }
+        ],
+        "roleMobileCount": 1,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "1062200001",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Урал",
+        "projectBranchLike": "URAL",
+        "city": "Магнитогорск",
+        "street": "50-летия Магнитки",
+        "projectName": "UniRus_MCH",
+        "projectId": 56
+    },
+    {
+        "storeId": 76704,
+        "storeCode": "TR_00000183",
+        "storeActive": true,
+        "projectStoreId": 614476,
+        "projectStoreCode": "ARN_3790",
+        "projectStoreName": "Формат Met",
+        "projectStoreActive": true,
+        "chainName": "Метро",
+        "chainBanner": "Метро",
+        "fullAddress": "Калужская обл, Калуга, Тульское шоссе, 51",
+        "region": "Калужская обл",
+        "merchs": [
+            {
+                "id": 37544,
+                "login": "Kolenkova.yuv",
+                "fullName": "Коленкова  Юлия  Валерьевна"
+            },
+            {
+                "id": 74637,
+                "login": "kolenkova_yuv1",
+                "fullName": "Коленкова Юлия Валерьевна"
+            }
+        ],
+        "supervisors": [
+            {
+                "id": 37878,
+                "login": "charkina_eyu",
+                "fullName": "Чаркина Елена Юрьевна"
+            },
+            {
+                "id": 41529,
+                "login": "guseva_la",
+                "fullName": "Гусева Лилия Андреевна"
+            }
+        ],
+        "roleMobileCount": 2,
+        "visitTime": 0,
+        "routeVisitPeriodRule": null,
+        "isImportantStore": false,
+        "projectStoreExternalCodeLike": "567",
+        "projectSaleChannelLike": "HYPERMARKET",
+        "trBranchLike": "Центр",
+        "projectBranchLike": "Центр",
+        "city": "Калуга",
+        "street": "Тульское шоссе",
+        "projectName": "ARNEST",
+        "projectId": 22
+    }
+]

@@ -1,0 +1,263 @@
+<div class="store-detail-container">
+  <div class="header">
+    <dx-button
+      text="К магазинам"
+      icon="back"
+      (onClick)="goBack()">
+    </dx-button>
+    <h2>Детализация магазина</h2>
+  </div>
+
+  @if (loading) {
+    <div>
+      <p>Загрузка данных...</p>
+    </div>
+  }
+
+  @if (error) {
+    <div class="error">
+      <p>{{ error }}</p>
+    </div>
+  }
+
+  @if (store && !loading) {
+    <div class="main-content">
+      <div class="left-sidebar">
+        <div class="info-card">
+          <h3>Общая информация</h3>
+
+          <div class="info-item">
+            <label>Id магазина:</label>
+            <span>{{ store.storeId }}</span>
+          </div>
+
+          <div class="info-item">
+            <label>Количество проектов:</label>
+            <span>{{ getProjectCount() }}</span>
+          </div>
+
+          <div class="info-item">
+            <label>Количество сотрудников:</label>
+            <span>{{ store.merchs.length + store.supervisors.length }}</span>
+          </div>
+
+          <div class="info-item">
+            <label>Координаты:</label>
+            <div class="coordinates">
+              <span>{{ getCoordinates() }}</span>
+              <dx-button
+                icon="edit"
+                type="default"
+                [hint]="'Редактировать координаты'"
+                stylingMode="text">
+              </dx-button>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <label>Адрес:</label>
+            <span>{{ store.fullAddress }}</span>
+          </div>
+
+          <div class="map-container">
+            <div class="map-placeholder">
+              <div class="map-content">
+                <div class="map-pin">Тут якобы карты</div>
+                <p>{{ store.city }}, {{ store.region }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="info-section">
+          <h3>ИНФОРМАЦИЯ О МАГАЗИНЕ</h3>
+
+          <div class="form-group">
+            <label>Проверять совпадение координат для ТТ:</label>
+            <dx-switch
+              [value]="true"
+              [hint]="'Включить проверку координат'">
+            </dx-switch>
+          </div>
+
+          <div class="form-group">
+            <label>График:</label>
+            <div class="schedule-buttons">
+              @for (scheduleDay of scheduleDays; track scheduleDay.day) {
+                <dx-button
+                  [text]="scheduleDay.day"
+                  [type]="scheduleDay.active ? 'default' : 'normal'"
+                  [stylingMode]="'outlined'"
+                  (onClick)="toggleScheduleDay(scheduleDay)">
+                </dx-button>
+              }
+              <dx-button
+                icon="edit"
+                type="default"
+                [hint]="'Редактировать график'"
+                stylingMode="text"
+                (onClick)="editSchedule()">
+              </dx-button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Название:</label>
+              <dx-text-box
+                [value]="store?.projectStoreName || 'Не указано'"
+                [readOnly]="true">
+              </dx-text-box>
+            </div>
+
+            <div class="form-group">
+              <label>Код ТТ:</label>
+              <dx-text-box
+                [value]="store?.projectStoreCode || 'Не указано'"
+                [readOnly]="true">
+              </dx-text-box>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Территория:</label>
+              <dx-text-box
+                [value]="store?.trBranchLike || 'Не указано'"
+                [readOnly]="true">
+              </dx-text-box>
+            </div>
+
+            <div class="form-group">
+              <label>Сеть:</label>
+              <dx-text-box
+                [value]="store?.chainName || 'Не указано'"
+                [readOnly]="true">
+              </dx-text-box>
+            </div>
+          </div>
+
+          <div class="visits-table">
+            <h4>Параметры визитов</h4>
+
+            @if (visitsDataSource.length === 0) {
+              <div class="no-data">
+                <p>Нет данных о параметрах визитов</p>
+              </div>
+            }
+
+            <dx-data-grid
+              [dataSource]="visitsDataSource"
+              [showBorders]="true"
+              [rowAlternationEnabled]="true"
+              [allowColumnResizing]="true"
+              [showColumnLines]="true"
+              [showRowLines]="true"
+              [hoverStateEnabled]="true"
+              [paging]="{ enabled: false }"
+              [scrolling]="{ mode: 'standard' }">
+
+              <dxi-column
+                dataField="visitType"
+                caption="Тип визита">
+              </dxi-column>
+
+              <dxi-column
+                dataField="visitCount"
+                caption="Количество визитов">
+              </dxi-column>
+
+              <dxi-column
+                dataField="recommendedTime"
+                caption="Рекомендованное время (мин)"
+                dataType="number">
+              </dxi-column>
+
+              <dxi-column
+                dataField="minTime"
+                caption="Минимальное время (мин)"
+                dataType="number">
+              </dxi-column>
+
+              <dxi-column
+                caption="Действия"
+                cellTemplate="actionsTemplate">
+                <div *dxTemplate="let data of 'actionsTemplate'">
+                  <dx-button
+                    icon="edit"
+                    type="default"
+                    [hint]="'Редактировать'"
+                    stylingMode="text"
+                    (onClick)="editVisit(data.data)">
+                  </dx-button>
+                </div>
+              </dxi-column>
+
+            </dx-data-grid>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Секция сотрудников на всю ширину -->
+    <div class="employees-section">
+      <h3>СОТРУДНИКИ</h3>
+
+      @if (employeesDataSource.length === 0) {
+        <div class="no-data">
+          <p>Нет данных о сотрудниках</p>
+          <small>Количество сотрудников: {{ store?.merchs?.length || 0 }}
+            мерчендайзеров, {{ store?.supervisors?.length || 0 }} супервайзеров</small>
+        </div>
+      }
+
+        <dx-data-grid
+          [dataSource]="employeesDataSource"
+          [scrolling]="{ mode: 'standard' }"
+          [showBorders]="true"
+          [height]="300"
+          [width]="'100%'"
+        >
+
+        <dxi-column
+          dataField="active"
+          caption="Активно"
+          [width]="100"
+          dataType="boolean"
+          cellTemplate="activeTemplate">
+          <div *dxTemplate="let data of 'activeTemplate'">
+            <dx-switch
+              [value]="data.value"
+              [hint]="data.value ? 'Активен' : 'Неактивен'">
+            </dx-switch>
+          </div>
+        </dxi-column>
+
+        <dxi-column
+          dataField="code"
+          caption="Код"
+          [width]="150">
+        </dxi-column>
+
+        <dxi-column
+          dataField="employee"
+          caption="Сотрудник"
+          [width]="250">
+        </dxi-column>
+
+      </dx-data-grid>
+
+      <div class="employees-actions">
+        <dx-button
+          class="employees-actions--button"
+          text="Редактировать"
+          icon="edit"
+          (onClick)="editEmployees()">
+        </dx-button>
+      </div>
+    </div>
+  }
+</div>

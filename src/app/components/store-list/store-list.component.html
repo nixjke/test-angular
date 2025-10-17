@@ -1,0 +1,102 @@
+<div>
+  <h3>Список магазинов</h3>
+
+  <dx-data-grid
+    [dataSource]="stores"
+    [showBorders]="true"
+    [rowAlternationEnabled]="true"
+    [allowColumnResizing]="true"
+    [columnAutoWidth]="true"
+    [showColumnLines]="true"
+    [showRowLines]="true"
+    [hoverStateEnabled]="true"
+    [selection]="{ mode: 'single' }"
+    (onRowClick)="onRowClick($event)"
+    [filterRow]="{ visible: true }"
+    [headerFilter]="{ visible: true }"
+    [searchPanel]="{ visible: true, placeholder: 'Поиск...' }"
+    [scrolling]="{ mode: 'virtual' }"
+    [height]="600">
+
+    <dxi-column
+      dataField="projectStoreName"
+      caption="Название магазина"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="chainName"
+      caption="Сеть"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="projectStoreCode"
+      caption="Код магазина"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="fullAddress"
+      caption="Адрес"
+      [width]="350"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="region"
+      caption="Регион"
+      [width]="300"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="city"
+      caption="Город"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="roleMobileCount"
+      caption="Кол-во мерчендайзеров"
+      [allowFiltering]="true"
+      [allowSorting]="true"
+      dataType="number">
+    </dxi-column>
+
+    <dxi-column
+      dataField="projectName"
+      caption="Проект"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="projectSaleChannelLike"
+      caption="Канал продаж"
+      [width]="200"
+      [allowFiltering]="true"
+      [allowSorting]="true">
+    </dxi-column>
+
+    <dxi-column
+      dataField="storeActive"
+      caption="Активен"
+      [allowFiltering]="true"
+      [allowSorting]="true"
+      dataType="boolean"
+      [lookup]="{
+        dataSource: [{ value: true, text: 'Да' }, { value: false, text: 'Нет' }],
+        valueExpr: 'value',
+        displayExpr: 'text'
+      }">
+    </dxi-column>
+
+  </dx-data-grid>
+</div>
