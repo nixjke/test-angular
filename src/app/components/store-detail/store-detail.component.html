@@ -107,7 +107,7 @@
             <div class="form-group">
               <label>Название:</label>
               <dx-text-box
-                [value]="store?.projectStoreName || 'Не указано'"
+                [value]="store.projectStoreName || 'Не указано'"
                 [readOnly]="true">
               </dx-text-box>
             </div>
@@ -115,7 +115,7 @@
             <div class="form-group">
               <label>Код ТТ:</label>
               <dx-text-box
-                [value]="store?.projectStoreCode || 'Не указано'"
+                [value]="store.projectStoreCode || 'Не указано'"
                 [readOnly]="true">
               </dx-text-box>
             </div>
@@ -125,7 +125,7 @@
             <div class="form-group">
               <label>Территория:</label>
               <dx-text-box
-                [value]="store?.trBranchLike || 'Не указано'"
+                [value]="store.trBranchLike || 'Не указано'"
                 [readOnly]="true">
               </dx-text-box>
             </div>
@@ -133,7 +133,7 @@
             <div class="form-group">
               <label>Сеть:</label>
               <dx-text-box
-                [value]="store?.chainName || 'Не указано'"
+                [value]="store.chainName || 'Не указано'"
                 [readOnly]="true">
               </dx-text-box>
             </div>
@@ -209,8 +209,8 @@
       @if (employeesDataSource.length === 0) {
         <div class="no-data">
           <p>Нет данных о сотрудниках</p>
-          <small>Количество сотрудников: {{ store?.merchs?.length || 0 }}
-            мерчендайзеров, {{ store?.supervisors?.length || 0 }} супервайзеров</small>
+          <small>Количество сотрудников: {{ store.merchs.length || 0 }}
+            мерчендайзеров, {{ store.supervisors.length || 0 }} супервайзеров</small>
         </div>
       }
 
